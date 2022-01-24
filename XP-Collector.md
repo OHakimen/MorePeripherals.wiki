@@ -1,4 +1,4 @@
-###XP Collector
+### XP Collector
 
 The XP collector works in a area around the block, and also works as a player level storage (right click on the block).
 
