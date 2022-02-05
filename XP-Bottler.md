@@ -4,4 +4,4 @@ By using the stored XP in the [XP Collector](https://github.com/JheffersonMarque
 
 | Methods | Descriptions |
 | ------- | ------------ |
-| bottleXP(input, output, xp_collector) | By passing the names of the input and output inventories, and the name of the xp collector, creates a Bottle of Enchanting, consuming a Glass bottle from the input and 8 xp points of the collector. | 
+| bottleXP(input:string, output:string, xp_collector:string) | By passing the names of the input and output inventories, and the name of the xp collector, creates a Bottle of Enchanting, consuming a Glass bottle from the input and 8 xp points of the collector. | 
